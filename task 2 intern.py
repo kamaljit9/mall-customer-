@@ -104,7 +104,7 @@ for i in range(optimal_k):
                data[data['Cluster'] == i]['Spending Score (1-100)'],
                s=50, c=colors[i], label=f'Cluster {i}', alpha=0.7)
 
-# Plot cluster centers
+# Ploted cluster centers
 plt.scatter(cluster_centers[:, 0], cluster_centers[:, 1], s=200, c='yellow', 
            marker='X', edgecolors='black', label='Centroids')
 
